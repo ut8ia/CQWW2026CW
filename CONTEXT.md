@@ -1,1 +1,0 @@
-- (5 Dec) qrz-bio.html: iframe removed (QRZ does not show it); top block now = clickable preview image (CQWW2026CW/preview.jpg, 2x2 collage of slides 1/16/20/22) + big link + verbose numbered navigation instructions + PDF link.
